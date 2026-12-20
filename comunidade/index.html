@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Comunidade Casal Alinhado | Casais Semente</title>
+<meta name="description" content="O aplicativo de finanças do casal, uma aula por mês com as dúvidas dos casais e o curso Casal Alinhado. Condição Casais Semente só para os primeiros 50 casais.">
+<meta property="og:title" content="Comunidade Casal Alinhado">
+<meta property="og:description" content="App de finanças do casal + aula mensal + curso. Só para os primeiros 50 casais: 12x de R$ 19,90.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="../online/img/capa.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Work+Sans:wght@400;500;600&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+
+<script>
+  /* ===== Pixel da Meta (o mesmo da página do curso) ===== */
+  const PIXEL_ID = "2286207218621125";
+  if (PIXEL_ID) {
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+    n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+    document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', PIXEL_ID);
+    fbq('track', 'PageView');
+    fbq('track', 'ViewContent', {content_name: 'Comunidade Casal Alinhado', value: 238.80, currency: 'BRL'});
+  }
+</script>
+
+<style>
+  :root{
+    --bg:#FAF3EC; --bg-soft:#F3E9DD; --card:#FFFDFA;
+    --ink:#2B2019; --ink-soft:#6B5D53; --border:#E8DDD0;
+    --olive:#6B7A3A; --olive-dark:#52611F;
+    --sage:#4F6B54; --sage-bg:#E7EDE3;
+    --gold:#B98A3D; --gold-bg:#F3E7D0;
+    --radius:18px; --shadow:0 10px 32px -14px rgba(43,32,25,.28);
+    --wrap:1040px;
+    /* cores do app */
+    --app-bg:#F6F7F1; --app-card:#EDF0E6; --app-line:#D7DCC9; --app-ink:#1E2A22; --app-soft:#4B5A4E; --app-gold:#A9782F; --app-red:#B9564A; --app-green:#3F6259;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 'Work Sans',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+  img{max-width:100%;display:block}
+  h1,h2,h3{font-family:'Fraunces',Georgia,serif;font-weight:600;line-height:1.15;margin:0 0 .5em;letter-spacing:-.01em}
+  h1{font-size:clamp(32px,5.2vw,52px)}
+  h2{font-size:clamp(26px,3.8vw,40px)}
+  h3{font-size:21px}
+  p{margin:0 0 1em}
+  .wrap{max-width:var(--wrap);margin:0 auto;padding:0 20px}
+  section{padding:72px 0}
+  .eyebrow{font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--olive);margin-bottom:12px}
+  .lead{font-size:19px;color:var(--ink-soft);max-width:660px}
+  .center{text-align:center}
+  .center .lead{margin-left:auto;margin-right:auto}
+
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--olive);color:#fff;text-decoration:none;font-weight:600;font-size:17px;letter-spacing:.02em;padding:18px 34px;border-radius:999px;box-shadow:0 10px 24px -10px rgba(82,97,31,.7);transition:transform .15s,background .15s}
+  .btn:hover{background:var(--olive-dark);transform:translateY(-2px)}
+  .btn.light{background:var(--card);color:var(--olive-dark);box-shadow:none;border:1.5px solid var(--olive)}
+  .btn.light:hover{background:var(--sage-bg)}
+  .cta-note{font-size:14px;color:var(--ink-soft);margin-top:12px}
+
+  .seal{display:inline-flex;align-items:center;gap:8px;background:var(--gold-bg);color:#7A5A22;font-weight:600;font-size:14px;padding:8px 14px;border-radius:999px;margin-bottom:22px}
+  .seal:before{content:"";width:8px;height:8px;border-radius:50%;background:var(--gold)}
+
+  .hero{padding:0;background:var(--bg-soft)}
+  .hero-grid{display:grid;grid-template-columns:1.05fr 1fr;align-items:center;gap:48px;min-height:600px}
+  .hero-text{padding:64px 0}
+  .hero-photo{align-self:stretch;position:relative;overflow:hidden;border-radius:0 0 0 var(--radius)}
+  .hero-photo img{width:100%;height:100%;object-fit:cover;object-position:center 30%}
+  .brand{font-family:'Fraunces',serif;font-weight:600;font-size:18px;letter-spacing:.08em;text-transform:uppercase;color:var(--olive-dark);margin-bottom:24px}
+
+  /* o que entra */
+  .deliver{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:36px;text-align:left}
+  .d-card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:26px;box-shadow:var(--shadow);position:relative}
+  .d-card.star{border:2px solid var(--gold);background:#FFFBF2}
+  .d-card .tag{position:absolute;top:-12px;left:22px;background:var(--gold);color:#fff;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;padding:4px 10px;border-radius:999px}
+  .d-card .num{font-family:'Fraunces',serif;font-size:28px;color:var(--gold);line-height:1;margin-bottom:10px}
+  .d-card p{color:var(--ink-soft);font-size:16px;margin:0}
+  .d-card.soon{background:transparent;border-style:dashed;box-shadow:none}
+
+  /* app */
+  .app{background:var(--olive-dark);color:#F7F1E6}
+  .app h2{color:#fff}
+  .app .lead{color:#E3DFC9}
+  .app .eyebrow{color:var(--gold)}
+  .features{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;margin-top:56px}
+  .features + .features{margin-top:72px}
+  .features.rev .phone-col{order:2}
+  .f-text h3{color:#fff;font-size:26px}
+  .f-text p{color:#E3DFC9}
+  .f-text .pain{font-family:'Fraunces',serif;font-style:italic;font-size:20px;color:var(--gold);margin-bottom:10px}
+  .phone-col{display:flex;justify-content:center}
+  .note{font-size:13px;color:#C9C6AE;margin-top:40px;text-align:center}
+
+  .phone{width:300px;background:#0F1511;border-radius:42px;padding:12px;box-shadow:0 40px 60px -30px rgba(0,0,0,.7)}
+  .screen{background:var(--app-bg);border-radius:32px;overflow:hidden;color:var(--app-ink);font-family:'Inter',sans-serif;font-size:13px;min-height:520px}
+  .s-top{padding:22px 18px 14px;border-bottom:1px solid var(--app-line);background:#fff}
+  .s-top .t{font-family:'Fraunces',serif;font-weight:600;font-size:19px}
+  .s-top .s{font-size:11px;color:var(--app-soft)}
+  .s-body{padding:14px}
+  .mono{font-family:'IBM Plex Mono',monospace}
+  .tiles{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;margin-bottom:12px}
+  .tile{background:#fff;border:1px solid var(--app-line);border-left:3px solid var(--app-green);border-radius:8px;padding:8px}
+  .tile.out{border-left-color:var(--app-red)} .tile.bal{border-left-color:var(--app-gold)}
+  .tile .l{font-size:9px;letter-spacing:.06em;text-transform:uppercase;color:var(--app-soft)}
+  .tile .v{font-size:12px;font-weight:600}
+  .row{display:flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--app-line);border-radius:10px;padding:10px;margin-bottom:6px}
+  .dot{width:10px;height:10px;border-radius:50%;flex:none}
+  .row .n{flex:1} .row .n b{display:block;font-weight:600;font-size:12.5px} .row .n span{font-size:10.5px;color:var(--app-soft)}
+  .row .a{font-weight:600;font-size:12px}
+  .pill{display:inline-block;font-size:9.5px;background:#F6E9CF;color:#7A5A22;border-radius:999px;padding:2px 7px;margin-top:2px}
+  .chip{display:inline-block;font-size:11px;background:var(--app-card);border:1px solid var(--app-line);border-radius:999px;padding:5px 10px;margin:0 4px 6px 0}
+  .bar{height:8px;background:var(--app-card);border-radius:999px;overflow:hidden;margin:8px 0 6px}
+  .bar i{display:block;height:100%;background:var(--app-gold);border-radius:999px}
+  .goal{background:#fff;border:1px solid var(--app-line);border-radius:12px;padding:14px;margin-bottom:8px}
+  .goal b{font-size:13.5px}
+  .goal .meta{display:flex;justify-content:space-between;font-size:11px;color:var(--app-soft)}
+  .step{background:#fff;border:1px solid var(--app-line);border-radius:12px;padding:12px 14px;margin-bottom:8px}
+  .step .k{font-size:10px;color:var(--app-gold);font-weight:600;letter-spacing:.06em;text-transform:uppercase}
+  .step p{margin:4px 0 0;font-size:12px;line-height:1.5}
+  .step em{font-family:'Fraunces',serif;font-size:12.5px}
+  .s-btn{display:block;text-align:center;background:var(--app-ink);color:#fff;border-radius:10px;padding:10px;font-weight:600;font-size:12px;margin-top:10px}
+
+  /* aula */
+  .learn{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+  .check{list-style:none;padding:0;margin:0}
+  .check li{position:relative;padding:14px 0 14px 38px;border-bottom:1px solid var(--border)}
+  .check li:last-child{border-bottom:0}
+  .check li:before{content:"";position:absolute;left:0;top:17px;width:22px;height:22px;border-radius:50%;background:var(--sage-bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 12.5l4 4 8-9' fill='none' stroke='%234F6B54' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/16px no-repeat}
+  .quote{font-family:'Fraunces',serif;font-size:24px;line-height:1.35;color:var(--olive-dark);border-left:3px solid var(--gold);padding-left:22px;margin-top:28px}
+
+  .about{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center}
+  .about-photo{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);aspect-ratio:4/5;background:var(--bg-soft)}
+  .about-photo img{width:100%;height:100%;object-fit:cover}
+
+  .offer{background:var(--olive-dark);color:#F7F1E6}
+  .offer-box{max-width:560px;margin:0 auto;background:var(--card);color:var(--ink);border-radius:24px;padding:40px 32px;text-align:center;box-shadow:0 30px 60px -30px rgba(0,0,0,.6)}
+  .offer-box h2{font-size:30px}
+  .includes{list-style:none;padding:0;margin:20px 0 26px;text-align:left}
+  .includes li{padding:10px 0 10px 34px;position:relative;border-bottom:1px dashed var(--border)}
+  .includes li:before{content:"✓";position:absolute;left:4px;top:9px;color:var(--sage);font-weight:700}
+  .includes li.soon:before{content:"+";color:var(--gold)}
+  .price{font-family:'Fraunces',serif;font-weight:700;font-size:60px;line-height:1;color:var(--olive-dark);margin:6px 0 4px}
+  .price small{font-size:24px;vertical-align:.9em;margin-right:4px}
+  .price .x{font-size:28px;vertical-align:.7em;margin-right:6px;font-weight:600}
+  .installments{color:var(--ink-soft);margin-bottom:8px}
+  .limit{font-weight:600;color:#7A5A22;background:var(--gold-bg);border-radius:12px;padding:10px 14px;margin:14px 0 24px;font-size:15px}
+  .guarantee{display:flex;gap:14px;align-items:center;text-align:left;background:var(--sage-bg);border-radius:14px;padding:16px 18px;margin-top:24px;font-size:15px}
+  .guarantee b{font-family:'Fraunces',serif;font-size:26px;color:var(--sage);flex:none}
+
+  .faq{max-width:760px;margin:36px auto 0}
+  details{background:var(--card);border:1px solid var(--border);border-radius:14px;margin-bottom:12px;padding:0 22px}
+  summary{cursor:pointer;list-style:none;padding:20px 30px 20px 0;font-weight:600;position:relative}
+  summary::-webkit-details-marker{display:none}
+  summary:after{content:"+";position:absolute;right:0;top:14px;font-size:26px;color:var(--olive);font-weight:400}
+  details[open] summary:after{content:"–"}
+  details p{color:var(--ink-soft);padding-bottom:18px;margin:0}
+
+  .closing{text-align:center}
+  footer{padding:32px 0 96px;text-align:center;font-size:14px;color:var(--ink-soft);border-top:1px solid var(--border)}
+  footer a{color:var(--ink-soft)}
+  .sticky{position:fixed;left:0;right:0;bottom:0;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:rgba(250,243,236,.96);backdrop-filter:blur(6px);border-top:1px solid var(--border);display:none;z-index:10}
+  .sticky .btn{width:100%;padding:15px}
+
+  @media (max-width:900px){
+    .deliver{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:860px){
+    section{padding:56px 0}
+    .hero-grid{grid-template-columns:1fr;gap:0;min-height:0}
+    .hero-photo{order:-1;margin:0 -20px;border-radius:0;aspect-ratio:4/3.4}
+    .hero-text{padding:36px 0 48px}
+    .features,.learn,.about{grid-template-columns:1fr;gap:32px}
+    .features.rev .phone-col{order:0}
+    .sticky{display:block}
+    .btn{width:100%}
+    .offer-box{padding:32px 22px}
+  }
+  @media (max-width:520px){ .deliver{grid-template-columns:1fr} .phone{width:280px} }
+</style>
+</head>
+<body>
+
+<!-- CAPA -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-text">
+      <div class="brand">Casal Alinhado</div>
+      <div class="seal">Casais Semente · só para os primeiros 50 casais</div>
+      <h1>A comunidade para casais que querem decidir juntos, inclusive sobre o dinheiro</h1>
+      <p class="lead">O aplicativo de finanças do casal, uma aula por mês respondendo às dúvidas de vocês e o curso Casal Alinhado completo. Tudo num só lugar, com fé, diálogo e organização.</p>
+      <a class="btn js-buy" href="#oferta">Quero entrar como Casal Semente</a>
+      <p class="cta-note">12x de R$ 19,90 no plano anual · Garantia de 7 dias</p>
+    </div>
+    <div class="hero-photo">
+      <img src="../online/img/capa.jpg" alt="Carla e Douglas, do Casal Alinhado">
+    </div>
+  </div>
+</section>
+
+<!-- O QUE ENTRA -->
+<section>
+  <div class="wrap center">
+    <div class="eyebrow">O que vocês recebem</div>
+    <h2>Uma comunidade para caminhar juntos o ano inteiro</h2>
+    <p class="lead">Casamento não se cuida em um fim de semana. Se cuida no caminho, com ferramentas práticas e com quem tem os mesmos valores.</p>
+    <div class="deliver">
+      <div class="d-card star"><span class="tag">O diferencial</span><div class="num">01</div><h3>App Casal Alinhado Finanças</h3><p>O livro-caixa do casal, com contas fixas automáticas, metas dos sonhos e o Encontro do dinheiro.</p></div>
+      <div class="d-card"><div class="num">02</div><h3>Uma aula por mês</h3><p>Gravada por nós, respondendo às dúvidas que os casais enviam.</p></div>
+      <div class="d-card"><div class="num">03</div><h3>O curso Casal Alinhado</h3><p>As 11 aulas completas, para assistir no ritmo de vocês.</p></div>
+      <div class="d-card soon"><div class="num">04</div><h3>Em breve: encontros de casais</h3><p>Casais conectados por região e por interesses. Os Casais Semente serão os primeiros.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- O APP -->
+<section class="app" id="app">
+  <div class="wrap">
+    <div class="center">
+      <div class="eyebrow">O aplicativo</div>
+      <h2>Feito por nós, para a nossa casa. Agora, para a de vocês.</h2>
+      <p class="lead">Dinheiro é um dos assuntos que mais afastam casais. Criamos o Casal Alinhado Finanças para que os dois enxerguem o mesmo número e decidam em unidade. Funciona no celular e no computador, e os dois usam o mesmo livro-caixa.</p>
+    </div>
+
+    <div class="features">
+      <div class="f-text">
+        <div class="pain">"Para onde foi o nosso dinheiro?"</div>
+        <h3>Livro-caixa do casal</h3>
+        <p>Cada gasto lançado em segundos, por qualquer um dos dois. No fim do mês vocês veem quanto entrou, quanto saiu e para onde foi, separado nas 5 contas do orçamento do casal: ideal x real.</p>
+      </div>
+      <div class="phone-col">
+        <div class="phone"><div class="screen">
+          <div class="s-top"><div class="t">Livro-caixa</div><div class="s">Família Exemplo · Dezembro</div></div>
+          <div class="s-body">
+            <div class="tiles">
+              <div class="tile"><div class="l">Receitas</div><div class="v mono">8.400</div></div>
+              <div class="tile out"><div class="l">Despesas</div><div class="v mono">6.150</div></div>
+              <div class="tile bal"><div class="l">Saldo</div><div class="v mono">2.250</div></div>
+            </div>
+            <div class="row"><span class="dot" style="background:#3F6259"></span><div class="n"><b>Mercado</b><span>Alimentação · Carla</span></div><div class="a mono">-412,30</div></div>
+            <div class="row"><span class="dot" style="background:#A9782F"></span><div class="n"><b>Escola das crianças</b><span>Educação · conta fixa</span></div><div class="a mono">-890,00</div></div>
+            <div class="row"><span class="dot" style="background:#4F7C8C"></span><div class="n"><b>Tênis das crianças</b><span>Vestuário · Douglas</span></div><div class="a mono">-199,90</div></div>
+            <div class="row"><span class="dot" style="background:#B5657E"></span><div class="n"><b>Salão</b><span>Beleza · Carla</span></div><div class="a mono">-120,00</div></div>
+            <div class="row"><span class="dot" style="background:#6B7A3A"></span><div class="n"><b>Salário</b><span>Receita</span></div><div class="a mono" style="color:#3F6259">+5.200,00</div></div>
+          </div>
+        </div></div>
+      </div>
+    </div>
+
+    <div class="features rev">
+      <div class="phone-col">
+        <div class="phone"><div class="screen">
+          <div class="s-top"><div class="t">Contas fixas</div><div class="s">Lançadas todo mês, sozinhas</div></div>
+          <div class="s-body">
+            <div class="row"><span class="dot" style="background:#A9782F"></span><div class="n"><b>Aluguel</b><span>Todo dia 5</span></div><div class="a mono">1.800,00</div></div>
+            <div class="row"><span class="dot" style="background:#3F6259"></span><div class="n"><b>Energia elétrica</b><span>Todo dia 12<br><span class="pill">valor a confirmar</span></span></div><div class="a mono">~ 260,00</div></div>
+            <div class="row"><span class="dot" style="background:#4B5A4E"></span><div class="n"><b>Internet</b><span>Todo dia 15</span></div><div class="a mono">119,90</div></div>
+            <div class="row"><span class="dot" style="background:#A9782F"></span><div class="n"><b>Escola das crianças</b><span>Todo dia 10</span></div><div class="a mono">890,00</div></div>
+            <div class="row"><span class="dot" style="background:#B9564A"></span><div class="n"><b>Dízimo</b><span>Todo dia 1</span></div><div class="a mono">420,00</div></div>
+            <div class="s-btn">+ Nova conta fixa</div>
+          </div>
+        </div></div>
+      </div>
+      <div class="f-text">
+        <div class="pain">"Todo mês a gente esquecia uma conta."</div>
+        <h3>Contas fixas que se lançam sozinhas</h3>
+        <p>Cadastrem uma vez: aluguel, escola, internet, dízimo. Todo mês o app lança por vocês. Quando o valor varia, como a conta de luz, ele avisa "valor a confirmar" e vocês só ajustam.</p>
+      </div>
+    </div>
+
+    <div class="features">
+      <div class="f-text">
+        <div class="pain">"O sonho que nunca saía do papel."</div>
+        <h3>Metas dos sonhos</h3>
+        <p>A viagem, a reserva de emergência, a casa própria. Vocês definem o valor e a data, o app mostra quanto guardar por mês e a barra de progresso enche a cada passo.</p>
+      </div>
+      <div class="phone-col">
+        <div class="phone"><div class="screen">
+          <div class="s-top"><div class="t">Metas dos sonhos</div><div class="s">Sonhem juntos e acompanhem cada passo</div></div>
+          <div class="s-body">
+            <div class="goal"><b>Viagem de 15 anos de casados</b><div class="bar"><i style="width:62%"></i></div><div class="meta"><span class="mono">6.200 de 10.000</span><span>Guardar 475/mês</span></div></div>
+            <div class="goal"><b>Reserva de emergência</b><div class="bar"><i style="width:38%"></i></div><div class="meta"><span class="mono">9.500 de 25.000</span><span>Guardar 1.300/mês</span></div></div>
+            <div class="goal"><b>Entrada do apartamento</b><div class="bar"><i style="width:15%"></i></div><div class="meta"><span class="mono">12.000 de 80.000</span><span>Guardar 1.900/mês</span></div></div>
+            <div class="s-btn">+ Nova meta</div>
+          </div>
+        </div></div>
+      </div>
+    </div>
+
+    <div class="features rev">
+      <div class="phone-col">
+        <div class="phone"><div class="screen">
+          <div class="s-top"><div class="t">Encontro do dinheiro</div><div class="s">Uma conversa a dois, uma vez por mês</div></div>
+          <div class="s-body">
+            <div class="step"><div class="k">1 · Oração</div><p><em>Senhor, obrigado por tudo o que nos confiaste neste mês. Dá-nos sabedoria e unidade para decidirmos juntos.</em></p></div>
+            <div class="step"><div class="k">2 · Os números do mês</div><p>Receitas, despesas e saldo, comparados ao mês anterior.</p></div>
+            <div class="step"><div class="k">3 · Perguntas para o casal</div><p>O que nos deixou orgulhosos? O que queremos mudar no próximo mês?</p></div>
+            <div class="step"><div class="k">4 · Nossos acordos</div><p>Ex.: jantar fora uma vez por mês · guardar 10% para a viagem</p></div>
+            <div class="s-btn">Concluir encontro</div>
+          </div>
+        </div></div>
+      </div>
+      <div class="f-text">
+        <div class="pain">"Falar de dinheiro sempre virava discussão."</div>
+        <h3>Encontro do dinheiro</h3>
+        <p>Uma vez por mês, 30 minutos, sem celular. O app guia a conversa: começa com oração, mostra os números, faz as perguntas certas e registra os acordos do casal. Não é sobre planilha, é sobre unidade.</p>
+      </div>
+    </div>
+
+    <p class="note">Telas ilustrativas, com valores fictícios. O cônjuge entra de graça, no mesmo livro-caixa.</p>
+  </div>
+</section>
+
+<!-- AULA MENSAL -->
+<section>
+  <div class="wrap learn">
+    <div>
+      <div class="eyebrow">Aula mensal + curso</div>
+      <h2>A dúvida de vocês vira aula</h2>
+      <p class="lead">Todo mês gravamos uma aula respondendo às dúvidas que os casais da Comunidade enviam. E o curso Casal Alinhado completo fica com vocês desde o primeiro dia.</p>
+      <p class="quote">Acreditamos em casais que escolhem crescer juntos.</p>
+    </div>
+    <ul class="check">
+      <li>Uma aula nova por mês, com os temas que vocês trazem: rotina, comunicação, filhos, fé, dinheiro</li>
+      <li>As 11 aulas do curso Casal Alinhado: comunicação, linguagem do amor, orçamento familiar, espiritualidade no casamento e mais</li>
+      <li>Tudo na área de membros da Hotmart, no celular ou no computador</li>
+      <li>Em breve: encontros de casais por região e por interesses, para andar em comunidade</li>
+    </ul>
+  </div>
+</section>
+
+<!-- SOBRE -->
+<section style="background:var(--bg-soft)">
+  <div class="wrap about">
+    <div class="about-photo"><img src="../online/img/sobre.jpg" alt="Carla e Douglas"></div>
+    <div>
+      <div class="eyebrow">Quem somos</div>
+      <h2>Carla e Douglas</h2>
+      <p>Somos um casal comum, com diferenças como qualquer outro: um gastava mais, o outro economizava; um queria conversar, o outro se fechava. Escolhemos crescer juntos, e o que começou dentro da nossa casa passou a ajudar outros casais.</p>
+      <p>Criamos o Casal Alinhado para levar isso a mais famílias. O aplicativo nasceu da nossa própria necessidade de organizar o dinheiro de casa em unidade.</p>
+    </div>
+  </div>
+</section>
+
+<!-- OFERTA -->
+<section class="offer" id="oferta">
+  <div class="wrap">
+    <div class="offer-box">
+      <div class="eyebrow">Condição Casais Semente</div>
+      <h2>Comunidade Casal Alinhado</h2>
+      <ul class="includes">
+        <li>App Casal Alinhado Finanças para o casal</li>
+        <li>Uma aula gravada por mês com as dúvidas dos casais</li>
+        <li>Curso Casal Alinhado completo (11 aulas)</li>
+        <li class="soon">Em breve: encontros de casais por região</li>
+      </ul>
+      <div class="price"><span class="x">12x</span><small>R$</small>19,90</div>
+      <div class="installments">no plano anual, ou R$ 238,80 à vista</div>
+      <div class="limit">Só para os primeiros 50 casais. Depois, a condição se encerra e não volta.</div>
+      <a class="btn js-buy" href="https://pay.hotmart.com/M109080556H">Quero entrar como Casal Semente</a>
+      <div class="guarantee"><b>7 dias</b><span>Se não for para vocês, peçam o reembolso em até 7 dias pela Hotmart. Sem custo.</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section>
+  <div class="wrap">
+    <div class="center">
+      <div class="eyebrow">Perguntas frequentes</div>
+      <h2>Ainda com dúvidas?</h2>
+    </div>
+    <div class="faq">
+      <details><summary>Como recebo o acesso ao aplicativo?</summary><p>Logo depois da compra chega um e-mail com o código de acesso e o passo a passo. Vocês criam a conta, abrem o livro-caixa da família e convidam o cônjuge pelo próprio app.</p></details>
+      <details><summary>O cônjuge precisa pagar também?</summary><p>Não. Uma assinatura vale para o casal: os dois usam o mesmo livro-caixa, cada um com o seu login.</p></details>
+      <details><summary>Funciona no celular?</summary><p>Sim. O app funciona no navegador do celular e do computador, sem precisar instalar nada.</p></details>
+      <details><summary>Nossos dados financeiros ficam seguros?</summary><p>Cada livro-caixa só pode ser visto pelos membros daquela família. Nem outros casais da Comunidade têm acesso aos números de vocês.</p></details>
+      <details><summary>Como funciona a aula do mês?</summary><p>Vocês mandam a dúvida pelo e-mail ou pelo direct do @casal.alinhado. Todo mês gravamos uma aula respondendo às dúvidas que mais aparecem, e ela fica na área de membros.</p></details>
+      <details><summary>Como funciona o pagamento?</summary><p>É um plano anual de R$ 238,80, que pode ser parcelado em 12x de R$ 19,90 no cartão, ou pago à vista no Pix ou boleto. A compra é feita pela Hotmart.</p></details>
+      <details><summary>E se não for para nós?</summary><p>Vocês têm 7 dias de garantia: é só pedir o reembolso pela Hotmart, sem custo.</p></details>
+    </div>
+    <div class="center" style="margin-top:32px">
+      <a class="btn light" href="https://wa.me/message/PBG6HPN7NEWKB1" target="_blank" rel="noopener">Falar com a gente no WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<!-- FECHAMENTO -->
+<section class="closing" style="background:var(--bg-soft)">
+  <div class="wrap">
+    <h2>Como a semente de mostarda: começa pequena e cresce</h2>
+    <p class="lead" style="margin:0 auto 28px">Sejam um dos 50 Casais Semente da Comunidade Casal Alinhado.</p>
+    <a class="btn js-buy" href="https://pay.hotmart.com/M109080556H">Quero entrar como Casal Semente</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    © 2026 Casal Alinhado ·
+    <a href="https://www.instagram.com/casal.alinhado" target="_blank" rel="noopener">@casal.alinhado</a>
+  </div>
+</footer>
+
+<div class="sticky"><a class="btn js-buy" href="https://pay.hotmart.com/M109080556H">Entrar por 12x de R$ 19,90</a></div>
+
+<script>
+  document.querySelectorAll('.hero-photo img, .about-photo img').forEach(img => {
+    img.addEventListener('error', () => { img.style.display = 'none'; });
+  });
+  // Leva as UTMs do anúncio até o checkout e avisa o Pixel do clique
+  (function(){
+    const params = new URLSearchParams(location.search);
+    const keep = new URLSearchParams();
+    for (const [k, v] of params) if (k.startsWith('utm_') || k === 'src' || k === 'sck') keep.set(k, v);
+    document.querySelectorAll('.js-buy').forEach(a => {
+      if (!a.href.includes('hotmart')) return;
+      if ([...keep].length) a.href += (a.href.includes('?') ? '&' : '?') + keep.toString();
+      a.addEventListener('click', () => { if (window.fbq) fbq('track', 'InitiateCheckout', {value: 238.80, currency: 'BRL'}); });
+    });
+  })();
+</script>
+</body>
+</html>
