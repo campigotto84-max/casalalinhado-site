@@ -442,7 +442,7 @@
 <script>
 // Contador de vagas do lote atual (vem do app). Se não carregar, a página segue sem ele.
 fetch('https://casal-alinhado-financas.vercel.app/api/vagas').then(r => r.ok ? r.json() : null).then(v => {
-  if (!v || typeof v.restantes !== 'number' || v.restantes > v.tamanho) return;
+  if (!v || typeof v.restantes !== 'number' || v.restantes > v.tamanho || v.vendidas < 5) return; // só aparece a partir de 5 vendas
   const txt = v.restantes === 0 ? 'Vagas esgotadas neste lote' : (v.restantes === 1 ? 'Resta 1 vaga' : 'Restam ' + v.restantes + ' de ' + v.tamanho + ' vagas');
   document.querySelectorAll('.js-vagas').forEach(el => { el.hidden = false; el.querySelector('.vagas-txt').textContent = txt; el.querySelector('i').style.width = Math.round(100 * v.vendidas / v.tamanho) + '%'; });
   document.querySelectorAll('.js-vagas-seal').forEach(el => el.textContent = ' · ' + txt.toLowerCase());
