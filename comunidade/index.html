@@ -155,6 +155,9 @@
   .price small{font-size:24px;vertical-align:.9em;margin-right:4px}
   .price .x{font-size:28px;vertical-align:.7em;margin-right:6px;font-weight:600}
   .installments{color:var(--ink-soft);margin-bottom:8px}
+  .vagas{max-width:360px;margin:4px auto 10px;font-size:14px;font-weight:600;color:var(--olive-dark)}
+  .vagas-bar{display:block;height:8px;border-radius:99px;background:#E6E1D3;overflow:hidden;margin-bottom:6px}
+  .vagas-bar i{display:block;height:100%;background:#A9782F;border-radius:99px;width:0;transition:width .8s}
   .per-person{font-size:15px;color:var(--ink);margin:2px auto 12px;max-width:420px}
   .lock{background:#F3EAD7;border:1px solid #E3D2AE;border-radius:12px;padding:10px 14px;font-size:14px;color:var(--ink);margin:0 auto 12px;max-width:440px;line-height:1.5}
   .limit{font-weight:600;color:#7A5A22;background:var(--gold-bg);border-radius:12px;padding:10px 14px;margin:14px 0 24px;font-size:15px}
@@ -199,7 +202,7 @@
   <div class="wrap hero-grid">
     <div class="hero-text">
       <div class="brand">Casal Alinhado</div>
-      <div class="seal">Casais Semente · só para os primeiros 50 casais</div>
+      <div class="seal">Casais Semente · só para os primeiros 50 casais<span class="js-vagas-seal"></span></div>
       <h1>A comunidade para casais que querem decidir juntos, inclusive sobre o dinheiro</h1>
       <p class="lead">O aplicativo de finanças do casal, uma aula por mês respondendo às dúvidas de vocês e o curso Casal Alinhado completo. Tudo num só lugar, com fé, diálogo e organização.</p>
       <a class="btn js-buy" href="#oferta">Quero entrar como Casal Semente</a>
@@ -371,6 +374,7 @@
       <div class="price"><span class="x">12x</span><small>R$</small>19,90</div>
       <div class="installments">no plano anual, ou R$ 238,80 à vista</div>
       <div class="per-person">Uma assinatura <b>para o casal</b>: os dois usam juntos. Dá <b>R$ 9,95 por mês para cada um</b>.</div>
+      <div class="vagas js-vagas" hidden><span class="vagas-bar"><i></i></span><span class="vagas-txt"></span></div>
       <div class="limit">Só para os primeiros 50 casais. Depois, a condição se encerra e não volta.</div>
       <a class="btn js-buy" href="https://pay.hotmart.com/M109080556H">Quero entrar como Casal Semente</a>
       <div class="guarantee"><b>7 dias</b><span>Se não for para vocês, peçam o reembolso em até 7 dias pela Hotmart. Sem custo.</span></div>
@@ -434,6 +438,15 @@
       a.addEventListener('click', () => { if (window.fbq) fbq('track', 'InitiateCheckout', {value: 238.80, currency: 'BRL'}); });
     });
   })();
+</script>
+<script>
+// Contador de vagas do lote atual (vem do app). Se não carregar, a página segue sem ele.
+fetch('https://casal-alinhado-financas.vercel.app/api/vagas').then(r => r.ok ? r.json() : null).then(v => {
+  if (!v || typeof v.restantes !== 'number' || v.restantes > v.tamanho) return;
+  const txt = v.restantes === 0 ? 'Vagas esgotadas neste lote' : (v.restantes === 1 ? 'Resta 1 vaga' : 'Restam ' + v.restantes + ' de ' + v.tamanho + ' vagas');
+  document.querySelectorAll('.js-vagas').forEach(el => { el.hidden = false; el.querySelector('.vagas-txt').textContent = txt; el.querySelector('i').style.width = Math.round(100 * v.vendidas / v.tamanho) + '%'; });
+  document.querySelectorAll('.js-vagas-seal').forEach(el => el.textContent = ' · ' + txt.toLowerCase());
+}).catch(() => {});
 </script>
 </body>
 </html>
