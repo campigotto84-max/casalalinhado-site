@@ -78,6 +78,15 @@
   .hero-text{padding:64px 0}
   .hero-photo{align-self:stretch;position:relative;overflow:hidden;border-radius:0 0 0 var(--radius)}
   .hero-photo img{width:100%;height:100%;object-fit:cover;object-position:center 30%}
+  .hero h1 em{font-style:italic;color:var(--gold)}
+  .hero-list{list-style:none;padding:0;margin:4px 0 26px}
+  .hero-list li{position:relative;padding-left:30px;margin:8px 0;font-size:17px;color:var(--ink)}
+  .hero-list li:before{content:"";position:absolute;left:0;top:5px;width:18px;height:18px;border-radius:50%;background:var(--olive) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5 9-10'/%3E%3C/svg%3E") center/11px no-repeat}
+  .cta-note a{color:var(--olive-dark);font-weight:600;text-decoration:none;white-space:nowrap}
+  .hero-app{display:flex;flex-direction:column;align-items:center;justify-content:center;padding:48px 0}
+  .hero-phone{width:300px;background:#1E2412;border-radius:44px;padding:11px;box-shadow:0 40px 60px -30px rgba(40,50,15,.55)}
+  .hero-phone img{display:block;width:100%;height:auto;border-radius:34px}
+  .hero-ilus{font-size:12px;color:var(--ink-soft);margin-top:10px}
   .brand{font-family:'Fraunces',serif;font-weight:600;font-size:18px;letter-spacing:.08em;text-transform:uppercase;color:var(--olive-dark);margin-bottom:24px}
 
   /* o que entra */
@@ -184,8 +193,14 @@
   @media (max-width:860px){
     section{padding:56px 0}
     .hero-grid{grid-template-columns:1fr;gap:0;min-height:0}
-    .hero-photo{order:-1;margin:0 -20px;border-radius:0;aspect-ratio:4/3.4}
-    .hero-text{padding:36px 0 48px}
+    .hero-text{padding:30px 0 8px}
+    .hero h1{font-size:32px}
+    .hero .brand{margin-bottom:14px}
+    .hero .seal{margin-bottom:16px;font-size:13px}
+    .hero .lead{font-size:17px}
+    .hero-app{padding:24px 0 44px}
+    .hero-phone{width:240px;border-radius:36px;padding:9px}
+    .hero-phone img{border-radius:28px}
     .features,.learn,.about{grid-template-columns:1fr;gap:32px}
     .features.rev .phone-col{order:0}
     .sticky{display:block}
@@ -203,13 +218,19 @@
     <div class="hero-text">
       <div class="brand">Casal Alinhado</div>
       <div class="seal">Casais Semente · só para os primeiros 50 casais<span class="js-vagas-seal"></span></div>
-      <h1>A comunidade para casais que querem decidir juntos, inclusive sobre o dinheiro</h1>
-      <p class="lead">O aplicativo de finanças do casal, uma aula por mês respondendo às dúvidas de vocês e o curso Casal Alinhado completo. Tudo num só lugar, com fé, diálogo e organização.</p>
-      <a class="btn js-buy" href="#oferta">Quero entrar como Casal Semente</a>
-      <p class="cta-note">12x de R$ 19,90 por casal no plano anual · Garantia de 7 dias</p>
+      <h1>Para onde foi o dinheiro? <em>Descubram juntos</em>, no app do casal.</h1>
+      <p class="lead">O Casal Alinhado Finanças mostra, no celular dos dois, quanto entrou, para onde foi e quanto sobra. E todo mês um Encontro do dinheiro guiado para decidirem juntos, com calma e sem planilha.</p>
+      <ul class="hero-list">
+        <li>Os dois lançam e enxergam o mesmo número</li>
+        <li>Contas fixas e metas dos sonhos no automático</li>
+        <li>Aula nova todo mês e o curso Casal Alinhado completo</li>
+      </ul>
+      <a class="btn js-buy" href="https://pay.hotmart.com/M109080556H">Quero entrar · 12x de R$ 19,90</a>
+      <p class="cta-note">Por casal, no plano anual · Garantia de 7 dias · <a href="#app">Ver como funciona ↓</a></p>
     </div>
-    <div class="hero-photo">
-      <img src="../online/img/capa.jpg" alt="Carla e Douglas, do Casal Alinhado">
+    <div class="hero-app">
+      <div class="hero-phone"><img src="app-inicio.jpg" alt="Tela inicial do app Casal Alinhado Finanças" width="520" height="827" fetchpriority="high"></div>
+      <div class="hero-ilus">Valores ilustrativos</div>
     </div>
   </div>
 </section>
