@@ -448,5 +448,32 @@ fetch('https://casal-alinhado-financas.vercel.app/api/vagas').then(r => r.ok ? r
   document.querySelectorAll('.js-vagas-seal').forEach(el => el.textContent = ' · ' + txt.toLowerCase());
 }).catch(() => {});
 </script>
+<script>
+// Contador anônimo do funil (sem cookies, sem dados pessoais): visitas, rolagem e cliques no botão de compra.
+(function(){
+  var API='https://casal-alinhado-financas.vercel.app/api/evento';
+  var q=new URLSearchParams(location.search);
+  var origem=q.get('utm_source')||(q.get('fbclid')?'instagram-anuncio':'')||(document.referrer?new URL(document.referrer).hostname.replace(/^www\./,''):'direto');
+  var sid; try{sid=sessionStorage.getItem('ca_sid'); if(!sid){sid=Math.random().toString(36).slice(2)+Date.now().toString(36); sessionStorage.setItem('ca_sid',sid);}}catch(e){sid=Math.random().toString(36).slice(2)+Date.now().toString(36);}
+  var enviados={};
+  function ev(e,d){ if(enviados[e+(d||'')]) return; enviados[e+(d||'')]=1;
+    var body=JSON.stringify({p:'comunidade',e:e,s:sid,o:origem,d:d||''});
+    try{ if(navigator.sendBeacon && navigator.sendBeacon(API,new Blob([body],{type:'text/plain'}))) return; }catch(x){}
+    fetch(API,{method:'POST',body:body,keepalive:true,headers:{'Content-Type':'text/plain'}}).catch(function(){});
+  }
+  ev('view');
+  setTimeout(function(){ev('tempo30')},30000); setTimeout(function(){ev('tempo90')},90000);
+  function rolar(){ var h=document.documentElement; var pct=(h.scrollTop+innerHeight)/h.scrollHeight*100;
+    [25,50,75].forEach(function(n){ if(pct>=n) ev('scroll'+n); }); if(pct>=97) ev('scroll100'); }
+  addEventListener('scroll',rolar,{passive:true});
+  // Origem vai junto para a Hotmart (aparece em Vendas → filtro "Origem (SRC)")
+  var links=document.querySelectorAll('a[href^="https://pay.hotmart.com"]');
+  links.forEach(function(a,i){
+    try{ var u=new URL(a.href); u.searchParams.set('src',origem.slice(0,30)); a.href=u.toString(); }catch(x){}
+    a.addEventListener('click',function(){ ev('cta','botao'+(i+1)); });
+  });
+  document.querySelectorAll('details').forEach(function(d,i){ d.addEventListener('toggle',function(){ if(d.open) ev('faq','p'+(i+1)); }); });
+})();
+</script>
 </body>
 </html>
