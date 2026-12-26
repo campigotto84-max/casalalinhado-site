@@ -87,6 +87,8 @@
   .hero-phone{width:300px;background:#1E2412;border-radius:44px;padding:11px;box-shadow:0 40px 60px -30px rgba(40,50,15,.55)}
   .hero-phone img{display:block;width:100%;height:auto;border-radius:34px}
   .hero-ilus{font-size:12px;color:var(--ink-soft);margin-top:10px}
+  .hero-kicker{font-size:17px;font-weight:600;color:var(--olive);margin:0 0 8px}
+  .hero-mob,.hero-mob-ilus{display:none}
   .brand{font-family:'Fraunces',serif;font-weight:600;font-size:18px;letter-spacing:.08em;text-transform:uppercase;color:var(--olive-dark);margin-bottom:24px}
 
   /* o que entra */
@@ -201,6 +203,14 @@
     .hero-app{padding:24px 0 44px}
     .hero-phone{width:240px;border-radius:36px;padding:9px}
     .hero-phone img{border-radius:28px}
+    .hero-text{display:flex;flex-direction:column}
+    .hero-text .brand{order:1}.hero-text .seal{order:2}.hero-kicker{order:3}.hero-text h1{order:4}
+    .hero-mob{display:block;order:5;margin:4px auto 18px;width:100%;max-width:330px;height:250px;overflow:hidden;border-radius:26px 26px 0 0;background:#1E2412;padding:9px 9px 0;box-shadow:0 26px 40px -26px rgba(40,50,15,.55)}
+    .hero-mob img{display:block;width:100%;height:auto;border-radius:19px 19px 0 0}
+    .hero-mob-ilus{display:block;order:5;font-size:12px;color:var(--ink-soft);text-align:center;margin:-10px 0 14px}
+    .hero-text .lead{order:6;font-size:16px}
+    .hero-text .js-buy{order:7}.hero-text .cta-note{order:8}.hero-list{order:9;margin:22px 0 0}
+    .hero-app{display:none}
     .features,.learn,.about{grid-template-columns:1fr;gap:32px}
     .features.rev .phone-col{order:0}
     .sticky{display:block}
@@ -218,14 +228,17 @@
     <div class="hero-text">
       <div class="brand">Casal Alinhado</div>
       <div class="seal">Casais Semente · só para os primeiros 50 casais<span class="js-vagas-seal"></span></div>
+      <p class="hero-kicker">Os dois trabalham e, no fim do mês, o dinheiro some?</p>
       <h1>Para onde foi o dinheiro? <em>Descubram juntos</em>, no app do casal.</h1>
-      <p class="lead">O Casal Alinhado Finanças mostra, no celular dos dois, quanto entrou, para onde foi e quanto sobra. E todo mês um Encontro do dinheiro guiado para decidirem juntos, com calma e sem planilha.</p>
+      <div class="hero-mob"><img src="app-inicio.jpg" alt="Tela inicial do app Casal Alinhado Finanças" width="520" height="827"></div>
+      <p class="hero-mob-ilus">Valores ilustrativos</p>
+      <p class="lead">O app mostra, no celular dos dois, quanto entrou, para onde foi e quanto sobra. E todo mês um Encontro do dinheiro guiado para decidirem juntos.</p>
       <ul class="hero-list">
         <li>Os dois lançam e enxergam o mesmo número</li>
         <li>Contas fixas e metas dos sonhos no automático</li>
         <li>Aula nova todo mês e o curso Casal Alinhado completo</li>
       </ul>
-      <a class="btn js-buy" href="https://pay.hotmart.com/M109080556H">Quero entrar · 12x de R$ 19,90</a>
+      <a class="btn js-buy" href="https://pay.hotmart.com/M109080556H">Quero entrar · 12x de R$ 19,90 por ano</a>
       <p class="cta-note">Por casal, no plano anual · Garantia de 7 dias · <a href="#app">Ver como funciona ↓</a></p>
     </div>
     <div class="hero-app">
@@ -393,7 +406,7 @@
         <li class="soon">Em breve: encontros de casais por região</li>
       </ul>
       <div class="price"><span class="x">12x</span><small>R$</small>19,90</div>
-      <div class="installments">no plano anual, ou R$ 238,80 à vista</div>
+      <div class="installments">por ano (plano anual), ou R$ 238,80 à vista</div>
       <div class="per-person">Uma assinatura <b>para o casal</b>: os dois usam juntos. Dá <b>R$ 9,95 por mês para cada um</b>.</div>
       <div class="vagas js-vagas" hidden><span class="vagas-bar"><i></i></span><span class="vagas-txt"></span></div>
       <div class="limit">Só para os primeiros 50 casais. Depois, a condição se encerra e não volta.</div>
@@ -442,7 +455,7 @@
   </div>
 </footer>
 
-<div class="sticky"><a class="btn js-buy" href="https://pay.hotmart.com/M109080556H">Entrar por 12x de R$ 19,90</a></div>
+<div class="sticky"><a class="btn js-buy" href="https://pay.hotmart.com/M109080556H">Entrar · 12x de R$ 19,90 por ano</a></div>
 
 <script>
   document.querySelectorAll('.hero-photo img, .about-photo img').forEach(img => {
